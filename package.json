@@ -43,7 +43,7 @@
 	},
 	"overrides": {
 		"@types/node": "25.9.13",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
 		"typescript": "6.0.3",
 		"react": "19.3.1",
